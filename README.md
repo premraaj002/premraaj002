@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Premraaj S!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Freelance+App+Developer;IoT+Enthusiast;AI+%26+Computer+Vision+Developer;Building+Smart+Digital+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=App+Developer;IoT+Enthusiast;AI+%26+Computer+Vision+Developer;Building+Smart+Digital+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
