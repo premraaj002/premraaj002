@@ -1,5 +1,15 @@
-## Hi there 👋
+# Hey there! 👋 I'm Premraaj
 
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=premraaj002&show_icons=true&theme=tokyonight)
+
+### 📫 Connect with me
+
+- GitHub: https://github.com/premraaj002
+
+---
+⭐ Thanks for visiting my profile!
 <!--
 **premraaj002/premraaj002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
