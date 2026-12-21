@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 👨‍💻 Freelance App Developer building modern mobile applications.
+- 👨‍💻 App Developer building modern mobile applications.
 - 🎓 B.Tech Graduate in Electronics and Communication Engineering.
 - 📱 Developing cross-platform applications using Flutter.
 - 🔌 Passionate about IoT, embedded systems and hardware integration.
@@ -89,7 +89,7 @@
 
 ### 🤝 Let's Connect & Collaborate
 
-💼 Open to freelance app development, IoT solutions and AI project collaborations.
+💼 Open to app development, IoT solutions and AI project collaborations.
 
 <p align="center">
   <a href="https://github.com/premraaj002">
@@ -103,7 +103,6 @@
 ---
 
 <p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
   <br/>
   <i>Build • Innovate • Automate • Create</i>
 </p>
