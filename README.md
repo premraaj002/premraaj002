@@ -65,7 +65,63 @@
 <td width="50%" valign="top"></td>
 </tr>
 </table>
+---
+### Hobby Projects
 
+<details>
+<summary><b>🏠 Home Automation</b></summary>
+<br/>
+
+- Smart Fridge
+- Smart Dustbin
+- Dry and Wet Waste Dustbin
+- Automatic Door Open and Close
+- Home Rain Detection System
+
+</details>
+
+<details>
+<summary><b>🤖 Robotics and Sensing</b></summary>
+<br/>
+
+- Line Follower and Obstacle Avoiding Robot
+- Ultrasonic Radar
+- Human Detection using Ultrasonic Sensor
+- Seven Segment Display using Servo Motors
+
+</details>
+
+<details>
+<summary><b>🚦 Transport</b></summary>
+<br/>
+
+- Smart Parking System
+- Traffic Signal System using IR Sensors
+- Train Collision Detection System
+
+</details>
+
+<details>
+<summary><b>🌱 Environment and Safety</b></summary>
+<br/>
+
+- Soil Moisture Monitoring with LCD and Water Pump
+- Water Quality Checking System
+- Gas Detector
+
+</details>
+
+<details>
+<summary><b>❤️ Health and Assistive</b></summary>
+<br/>
+
+- Heart Rate and Pulse Oximeter
+- Hand Sign Detection using Flex Sensor
+- Automatic IV Bag Alert
+
+</details>
+
+---
 ---
 
 ### Achievements & Recognition
