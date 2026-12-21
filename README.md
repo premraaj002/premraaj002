@@ -51,11 +51,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📚 Face Recognition Library System</h3>
-<p>Library management system integrating facial recognition.</p>
-<b>Tech:</b> Python, FaceNet, MySQL, Flutter
-</td>
-<td width="50%" valign="top">
 <h3>📲 MVIT Forms</h3>
 <p>Mobile application for college form management and digital workflows.</p>
 <b>Tech:</b> Flutter, Firebase
