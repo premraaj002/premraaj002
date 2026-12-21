@@ -28,13 +28,14 @@
 <h3>📱 PaisaFlow</h3>
 <p>Personal finance management application for tracking income and expenses.</p>
 <b>Tech:</b> Flutter, Dart
+<a href="https://github.com/premraaj002/PaisaFlow">View Project →</a>
 </td>
 <td width="50%" valign="top">
 <h3>📒 Omnipad</h3>
 <p>Application development project focused on creating useful digital experiences.</p>
 <b>Tech:</b> Flutter
 <br/><br/>
-<a href="https://github.com/premraaj002/Omnipad">View Repository →</a>
+<a href="https://github.com/premraaj002/Omnipad">View Project →</a>
 </td>
 </tr>
 <tr>
