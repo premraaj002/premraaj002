@@ -89,7 +89,7 @@
 
 ### Let's Connect & Collaborate
 
-💼 Open to work on App development, IoT solutions and AI projects.
+Open to work on App development, IoT solutions and AI projects.
 
 <p align="center">
   <a href="mailto:premraaj002@gmail.com">
