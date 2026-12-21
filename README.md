@@ -8,7 +8,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" />
 </p>
 
-### 🚀 About Me
+### About Me
 
 - 👨‍💻 App Developer building modern mobile applications.
 - 🎓 B.Tech Graduate in Electronics and Communication Engineering.
@@ -20,7 +20,7 @@
 
 ---
 
-### 🔥 Featured Projects
+### Featured Projects
 
 <table>
 <tr>
@@ -63,14 +63,14 @@
 
 ---
 
-### 🏆 Achievements & Recognition
+### Achievements & Recognition
 
 - 🏆 **Unisys Innovation Program 2026** – Pre-Finalist, secured **24th Rank** out of 900+ projects across India.
 - 💻 **TCS CodeVita Season 13** – Ranked **1557 Worldwide**.
 
 ---
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=premraaj002&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -83,7 +83,7 @@
 
 ---
 
-### 🤝 Let's Connect & Collaborate
+### Let's Connect & Collaborate
 
 💼 Open to work on App development, IoT solutions and AI project collaborations.
 
