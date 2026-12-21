@@ -6,6 +6,10 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="Divider" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=premraaj002&label=Profile%20Views&color=39FF14&style=for-the-badge" alt="Profile views" />
+</p>
+
 ### About Me
 
 - 👨‍💻 App Developer building modern mobile applications.
