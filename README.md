@@ -89,7 +89,7 @@
 
 ### 🤝 Let's Connect & Collaborate
 
-💼 Open to app development, IoT solutions and AI project collaborations.
+💼 Open to work on App development, IoT solutions and AI project collaborations.
 
 <p align="center">
   <a href="https://github.com/premraaj002">
