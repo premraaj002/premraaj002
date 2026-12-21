@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Premraaj S!
+# 👋 Hey, I'm Premraaj S! <img align="right" src="https://komarev.com/ghpvc/?username=premraaj002&label=Profile%20Views&color=39FF14&style=for-the-badge" alt="Profile views" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=39FF14&center=true&vCenter=true&width=700&height=45&lines=App+Developer;IoT+Enthusiast" alt="Typing SVG" />
@@ -6,9 +6,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="Divider" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=premraaj002&label=Profile%20Views&color=39FF14&style=for-the-badge" alt="Profile views" />
-</p>
 
 ### About Me
 
